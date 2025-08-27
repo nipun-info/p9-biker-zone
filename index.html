@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biker Zone</title>
+
+    <!-- font awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Google font (poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <!-- Tailwind and daisy UI cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind customization -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        clifford: '#da373d',
+                        bikePrimary: '#E76F51',
+                        txtColor: 'rgba(108, 108, 108, 1)',
+                        bikeBackground: 'rgba(231, 111, 81, 0.1)',
+                    },
+                    fontFamily: {
+                        poppins: ["Poppins", "sans-serif"],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CSS customization -->
+    <style>
+
+    </style>
+</head>
+
+<body class="font-poppins">
+    <!-- ***** Header Section ***** -->
+    <header class="md:container mx-auto px-4">
+        <!-- navbar -->
+        <nav class="navbar bg-base-100 shadow-sm">
+            <div class="flex-1">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        <li><a>Home</a></li>
+                        <li><a>Shop</a></li>
+                        <li><a>News</a></li>
+                        <li><a>Contact</a></li>
+                    </ul>
+                </div>
+                <a class="text-xl font-bold">Biker Zone</a>
+            </div>
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1">
+                    <li><a>Home</a></li>
+                    <li><a>Shop</a></li>
+                    <li><a>News</a></li>
+                    <li><a>Contact</a></li>
+                </ul>
+            </div>
+            <div class="">
+                <a class="btn bg-bikePrimary">Login</a>
+            </div>
+        </nav>
+        <!-- banner-slider -->
+        <div class="carousel w-full bg-bikeBackground rounded-lg">
+            <!-- Slide-1 -->
+            <div id="slide1" class="carousel-item relative w-full">
+                <div class="flex items-center flex-col lg:flex-row p-12 lg:p-24">
+                    <!-- Text Content -->
+                    <div class="space-y-5 flex-1">
+                        <h1 class="text-6xl font-bold leading-[4rem]">Ride-on R15 V4 with Smile</h1>
+                        <p class="txtColor">Amet minim mollit non deserunt ullamcoest sit aliqua dolor do amet sint.
+                            Velit officia consequat duis enim velit mollit.</p>
+                        <a class="btn bg-bikePrimary text-white">Purchase</a>
+                    </div>
+                    <!-- Image Content -->
+                    <div class="flex-1">
+                        <img src="images/slider/bike1.png" alt="">
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                    <a href="#slide3" class="btn btn-circle">❮</a>
+                    <a href="#slide2" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <!-- Slide-2 -->
+            <div id="slide2" class="carousel-item relative w-full">
+                <div class="flex items-center flex-col lg:flex-row p-12 lg:p-24">
+                    <!-- Text Content -->
+                    <div class="space-y-5 flex-1">
+                        <h1 class="text-6xl font-bold leading-[4rem]">Ride-on R15 V4 with Smile</h1>
+                        <p class="txtColor">Amet minim mollit non deserunt ullamcoest sit aliqua dolor do amet sint.
+                            Velit officia consequat duis enim velit mollit.</p>
+                        <a class="btn bg-bikePrimary text-white">Purchase</a>
+                    </div>
+                    <!-- Image Content -->
+                    <div class="flex-1">
+                        <img src="images/slider/bike2.png" alt="">
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                    <a href="#slide1" class="btn btn-circle">❮</a>
+                    <a href="#slide3" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+            <!-- Slide-3 -->
+            <div id="slide3" class="carousel-item relative w-full">
+                <div class="flex items-center flex-col lg:flex-row p-12 lg:p-24">
+                    <!-- Text Content -->
+                    <div class="space-y-5 flex-1">
+                        <h1 class="text-6xl font-bold leading-[4rem]">Ride-on R15 V4 with Smile</h1>
+                        <p class="txtColor">Amet minim mollit non deserunt ullamcoest sit aliqua dolor do amet sint.
+                            Velit officia consequat duis enim velit mollit.</p>
+                        <a class="btn bg-bikePrimary text-white">Purchase</a>
+                    </div>
+                    <!-- Image Content -->
+                    <div class="flex-1">
+                        <img src="images/slider/bike3.png" alt="">
+                    </div>
+                </div>
+                <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+                    <a href="#slide2" class="btn btn-circle">❮</a>
+                    <a href="#slide1" class="btn btn-circle">❯</a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ***** Main Section ***** -->
+    <main class="md:container mx-auto">
+        <!-- Featured Bike -->
+        <section class="py-8 lg:py-24">
+            <!-- section-heading -->
+            <div class="max-w-2xl mx-auto text-center mb-8">
+                <h2 class="text-2xl lg:text-5xl font-bold mb-4">Fetured Bikes In This Year</h2>
+                <h4 class="text-[#e76f51] font-semibold">Best bike collection</h4>
+                <div class="border border-[#e76f51] w-1/6 mx-auto"></div>
+            </div>
+            <!-- image container -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-24 place-items-center">
+                <img src="images/others/feature-bike.png" alt="">
+                <img src="images/others/feature-bike.png" alt="">
+                <img src="images/others/feature-bike.png" alt="">
+            </div>
+        </section>
+
+        <!-- Latest News -->
+        <section class="py-8 lg:py-24 px-4">
+            <!-- section-heading -->
+            <div class="max-w-2xl mx-auto text-center mb-8 md:mb-16">
+                <h2 class="text-2xl lg:text-5xl font-bold mb-4">Latest News</h2>
+            </div>
+
+            <!-- news card container -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 place-items-start">
+                <!-- card-1 -->
+                <div class="border border-gray-300 shadow-2xl rounded-lg p-8">
+                    <figure>
+                        <img src="./images/others/latest1.png" alt="Shoes" />
+                    </figure>
+                    <div class="space-y-5 mt-5">
+                        <h2 class="text-2xl font-bold">Ducati XDIAVEL S-73</h2>
+                        <p class="text-txtColor">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus sed
+                            id nisi lectus at.
+                        </p>
+                        <div class="">
+                            <a class="btn bg-bikePrimary text-white">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card-2 -->
+                <div class="border border-gray-300 shadow-2xl rounded-lg p-8">
+                    <figure>
+                        <img src="./images/others/latest2.png" alt="Shoes" />
+                    </figure>
+                    <div class="space-y-5 mt-5">
+                        <h2 class="text-xl lg:text-2xl font-bold">Motorcycles & Scooters</h2>
+                        <p class="text-txtColor">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus sed
+                            id nisi lectus at.
+                        </p>
+                        <div class="">
+                            <a class="btn bg-transparent  border border-red-600 text-red-600 ">Read More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- card-3 -->
+                <div class="border border-gray-300 shadow-2xl rounded-lg p-8">
+                    <figure>
+                        <img src="./images/others/latest3.png" alt="Shoes" />
+                    </figure>
+                    <div class="space-y-5 mt-5">
+                        <h2 class="text-2xl font-bold">2021 Honda CBR500R</h2>
+                        <p class="text-txtColor">
+                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lacus, fermentum amet faucibus sed
+                            id nisi lectus at.
+                        </p>
+                        <div class="">
+                            <a class="btn bg-bikePrimary text-white">Read More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Happy Client Section -->
+        <section class="py-8 lg:py-24 px-4">
+            <!-- section-heading -->
+            <div class="max-w-2xl mx-auto text-center mb-8 md:mb-16">
+                <h2 class="text-2xl lg:text-5xl font-bold mb-4">Happy <span class="text-orange-600"> Clients says</span>
+                </h2>
+            </div>
+
+            <!-- clients reviews -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- card-1 -->
+                <div class="border border-gray-200 rounded-lg shadow-md text-center p-8">
+                    <figure>
+                        <img class="h-36 w-36 inline" src="images/others/user-1.png" alt="">
+                    </figure>
+                    <div class="mt-6 space-y-4">
+                        <p class="text-txtColor">
+                            Slate helps you see howmany more days you needto work to reach your financialgoal for the
+                            month and year.
+                        </p>
+                        <div class="rating">
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="1 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="2 star" checked="checked" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="3 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="4 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="5 star" />
+                        </div>
+                        <h4 class="font-semibold text-cyan-800">Regina Miles</h4>
+                        <h4 class="font-bold">Banker</h4>
+                    </div>
+                </div>
+                <!-- card-2 -->
+                <div class="border border-gray-200 rounded-lg shadow-md text-center p-8">
+                    <figure>
+                        <img class="h-36 w-36 inline" src="images/others/user-2.png" alt="">
+                    </figure>
+                    <div class="mt-6 space-y-4">
+                        <p class="text-txtColor">
+                            Slate helps you see howmany more days you needto work to reach your financialgoal for the
+                            month and year.
+                        </p>
+                        <div class="rating">
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="1 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="2 star" checked="checked" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="3 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="4 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="5 star" />
+                        </div>
+                        <h4 class="font-semibold text-cyan-800">Regina Miles</h4>
+                        <h4 class="font-bold">Banker</h4>
+                    </div>
+                </div>
+                <!-- card-3 -->
+                <div class="border border-gray-200 rounded-lg shadow-md text-center p-8">
+                    <figure>
+                        <img class="h-36 w-36 inline" src="images/others/user-3.png" alt="">
+                    </figure>
+                    <div class="mt-6 space-y-4">
+                        <p class="text-txtColor">
+                            Slate helps you see howmany more days you needto work to reach your financialgoal for the
+                            month and year.
+                        </p>
+                        <div class="rating">
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="1 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="2 star" checked="checked" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="3 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="4 star" />
+                            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400"
+                                aria-label="5 star" />
+                        </div>
+                        <h4 class="font-semibold text-cyan-800">Regina Miles</h4>
+                        <h4 class="font-bold">Banker</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Frequently Asked Section -->
+        <section class="py-8 lg:py-24 px-4">
+            <!-- section-heading -->
+            <div class="max-w-3xl mx-auto text-center mb-8 md:mb-16">
+                <h2 class="text-2xl lg:text-5xl font-bold mb-4">Frequently Asked <span
+                        class="text-orange-600">Questions</span> </h2>
+            </div>
+
+            <!-- ask your question -->
+            <div class="hero">
+                <div class="hero-content flex-col lg:flex-row gap-16">
+                    <div>
+                        <img src="images/others/faq.png" class="max-w-lgrounded-lg " />
+                    </div>
+
+                    <!-- accordion -->
+                    <div class="space-y-5 lg:w-[50%]">
+                        <!-- faq-1 -->
+                        <div class="collapse collapse-arrow border border-gray-300">
+                            <input type="radio" name="my-accordion-2" checked="checked" />
+                            <div class="collapse-title text-xl font-medium">
+                                What are the most important things I should know about riding a bike?
+                            </div>
+                            <div class="collapse-content">
+                                <p class="text-txtColor">
+                                    Safety First! Always obey the rules of the road. Obey all traffic signals, signs,
+                                    and laws. Get in the mindset of “driving” your bike—not just “riding” your bike.
+                                    This will help you be a more focused and legally compliant bike rider.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- faq-2 -->
+                        <div class="collapse collapse-arrow border border-gray-300">
+                            <input type="radio" name="my-accordion-2" checked="checked" />
+                            <div class="collapse-title text-xl font-medium">
+                                How can I tell if my helmet is old and I need a new one?
+                            </div>
+                            <div class="collapse-content">
+                                <p class="text-txtColor">
+                                    Safety First! Always obey the rules of the road. Obey all traffic signals, signs,
+                                    and laws. Get in the mindset of “driving” your bike—not just “riding” your bike.
+                                    This will help you be a more focused and legally compliant bike rider.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- faq-3 -->
+                        <div class="collapse collapse-arrow border border-gray-300">
+                            <input type="radio" name="my-accordion-2" checked="checked" />
+                            <div class="collapse-title text-xl font-medium">
+                                My bike has been in storage is it safe to ride?
+                            </div>
+                            <div class="collapse-content">
+                                <p class="text-txtColor">
+                                    Safety First! Always obey the rules of the road. Obey all traffic signals, signs,
+                                    and laws. Get in the mindset of “driving” your bike—not just “riding” your bike.
+                                    This will help you be a more focused and legally compliant bike rider.
+                                </p>
+                            </div>
+                        </div>
+                        <!-- faq-4 -->
+                        <div class="collapse collapse-arrow border border-gray-300">
+                            <input type="radio" name="my-accordion-2" checked="checked" />
+                            <div class="collapse-title text-xl font-medium">
+                                What rules should I follow when riding my bike?
+                            </div>
+                            <div class="collapse-content">
+                                <p class="text-txtColor">
+                                    Safety First! Always obey the rules of the road. Obey all traffic signals, signs,
+                                    and laws. Get in the mindset of “driving” your bike—not just “riding” your bike.
+                                    This will help you be a more focused and legally compliant bike rider.
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ***** Footer Section ***** -->
+    <footer class="bg-black text-txtColor ">
+        <div class="md:container mx-auto py-8 lg:py-16 ">
+            <div class="md:flex gap-4 px-8 ">
+                <div class="flex-1 space-y-4 mb-4 ">
+                    <div class="space-x-4">
+                        <a href="#">Download Now</a>
+                        <a href="#">License</a>
+                    </div>
+                    <div class="list-none md:flex gap-4">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Help</a></li>
+                        <li><a href="#">Privacy Ploicy</a></li>
+                    </div>
+                    <div>
+                        <p>© 2020 bike. All rights reserved</p>
+                    </div>
+                </div>
+
+                <div class="">
+                    <h3 class="text-xl font-bold mb-4">Get the App</h3>
+                    <div>
+                        <img class="w-32 mb-2" src="images/others/android.png" alt="">
+                        <img class="w-32" src="images/others/ios.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
